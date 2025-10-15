@@ -1,0 +1,18 @@
+[app]
+name = "My App"
+version = "1.0.1"
+debug = true
+
+[api]
+url = "https://api.example.com"
+timeout = 5000
+key = "your-api-key-here"
+
+[database]
+host = "localhost"
+port = 5432
+name = "mydb"
+
+[features]
+enable_analytics = true
+enable_logging = false

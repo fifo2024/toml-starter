@@ -1,2 +1,2 @@
-# toml-starter
-toml starter
+# vite-starter
+vite project starter
